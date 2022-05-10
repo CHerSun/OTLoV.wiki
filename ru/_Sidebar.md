@@ -11,9 +11,9 @@
 
 * Основы XML
 * Принципы
-* Цвета
+* Опции RegEx
 * Правила
-  * Match
+  * [Match](template-match-ru)
   * Detect
   * Template
   * File

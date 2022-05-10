@@ -11,9 +11,9 @@
 
 * XML basics
 * Principles
-* Colors
+* Regex options
 * Rules
-  * Match
+  * [Match](template-match)
   * Detect
   * Template
   * File

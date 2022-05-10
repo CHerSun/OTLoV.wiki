@@ -16,7 +16,7 @@ Hex code, name       | Prio | Color & Meaning
 ## XML syntax
 
 ``` xml
-<Highlight Key='' Priority='#' Background='' Foreground='' Match='' Exclude='' Pattern='' Comment=''/>
+<Highlight Key='' Priority='#' Background='' Foreground='' Match='' Exclude='' RO='' Pattern='' Comment=''/>
 ```
 
 ## XML attributes
@@ -24,10 +24,10 @@ Hex code, name       | Prio | Color & Meaning
 Name               | Type          | Meaning
 -------------------|---------------|--------
 `Key`              | text          | Any text. Used as a key for highlights comparison. There could be only 1 same-key highlight. Useful to limit for statuses.
-`Priority`         | 0...255       | Integer value. The higher - the more priority for a highlight. Higher priority highlights can overwrite lower priority ones.
-`Background`       | Color         | Background color to apply. Default = transparent. Background color is the recommended way for highlights.
-`Foreground`       | Color         | Foreground color to apply. Default = black.
-`Match`, `Exclude` | Match         | A Match rule to prefilter lines
+`Priority`         | 0...255       | Integer value. Default = **128**. The higher - the more priority for a highlight. Higher priority highlights can overwrite lower priority ones.
+`Background`       | Color         | Background color to apply. Default = **transparent**. Background color is the recommended way for highlights.
+`Foreground`       | Color         | Foreground color to apply. Default = **black**.
+`Match`, `Exclude`, `RO` | [Match](template-match) | A Match rule to prefilter lines
 `Pattern`          | RegEx pattern | A RegEx pattern to select what exactly to highlight. If not defined - `Match` values will be used.
 `Comment`          | text          | Text to show in the tooltip.
 
