@@ -1,0 +1,43 @@
+OTLoV uses colored highlights extensively. This allows to give fast visual feedback on system status and points of interest. It's important to use colors consistently. For most highlighting you should use background coloring.
+
+Recommended colors and priorities:
+
+Name       | Hex code | Prio | Color & Meaning
+-----------|----------|------|-----------------
+LightCoral | #F08080  | 200  | ![#F08080](https://via.placeholder.com/15/F08080/000000?text=+) Critical status or fault
+           | #F2D463  | 150  | ![#F2D463](https://via.placeholder.com/15/F2D463/000000?text=+) Warning / attention required
+           | #90D58D  | 100  | ![#90D58D](https://via.placeholder.com/15/90D58D/000000?text=+) Known good status
+           | #C9C8CF  |  50  | ![#C9C8CF](https://via.placeholder.com/15/C9C8CF/000000?text=+) Minor attention, like no data fetched. 
+           | #90D58D  |   0  | ![#90D58D](https://via.placeholder.com/15/90D58D/000000?text=+) As `Foreground` color for insignificant things, like command completion.
+           | #C9C8CF  |   0  | ![#C9C8CF](https://via.placeholder.com/15/C9C8CF/000000?text=+) As `Foreground` color for insignificant things to grey them out.
+LightBlue  | #ADD8E6  |   0  | ![#ADD8E6](https://via.placeholder.com/15/ADD8E6/000000?text=+) A helper color to distinguish things, like owner, or to highlight a certain field, like SN for the user.
+Wheat      | #F5DEB3  |   0  | ![#F5DEB3](https://via.placeholder.com/15/F5DEB3/000000?text=+) A helper color to distinguish things, like owner, or to highlight a certain field, like SN for the user.
+
+## XML syntax
+
+``` xml
+<Highlight Key='' Priority='#' Background='' Foreground='' Match='' Exclude='' Pattern='' Comment=''/>
+```
+
+## XML attributes
+
+Name               | Type          | Meaning
+-------------------|---------------|--------
+`Key`              | text          | Any text. Used as a key for highlights comparison. There could be only 1 same-key highlight. Useful to limit for statuses.
+`Priority`         | 0...255       | Integer value. The higher - the more priority for a highlight. Higher priority highlights can overwrite lower priority ones.
+`Background`       | Color         | Background color to apply. Default = transparent. Background color is the recommended way for highlights.
+`Foreground`       | Color         | Foreground color to apply. Default = black.
+`Match`, `Exclude` | Match         | A Match rule to prefilter lines
+`Pattern`          | RegEx pattern | A RegEx pattern to select what exactly to highlight. If not defined - `Match` values will be used.
+`Comment`          | text          | Text to show in the tooltip.
+
+## Color
+
+Color could be defined either by its hex code or you can use one of [named HTML colors](https://docs.microsoft.com/en-us/dotnet/api/system.windows.media.colors?view=netframework-4.7.2).
+
+For the hex code either `#RRGGBB` or `#AARRGGBB` are supported, where:
+
+* `AA` = alpha byte (0 = transparent, FF = solid)
+* `RR` = red byte (0 = no red component, FF = maximum red component)
+* `GG` = green byte
+* `BB` = blue byte
