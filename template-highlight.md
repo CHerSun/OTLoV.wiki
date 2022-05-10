@@ -5,11 +5,11 @@ Recommended colors and priorities:
 Name       | Hex code | Prio | Color & Meaning
 -----------|----------|------|-----------------
 LightCoral | #F08080  | 200  | ![#F08080](https://via.placeholder.com/15/F08080/000000?text=+) Critical status or fault
-           | #F2D463  | 150  | ![#F2D463](https://via.placeholder.com/15/F2D463/000000?text=+) Warning / attention required
-           | #90D58D  | 100  | ![#90D58D](https://via.placeholder.com/15/90D58D/000000?text=+) Known good status
-           | #C9C8CF  |  50  | ![#C9C8CF](https://via.placeholder.com/15/C9C8CF/000000?text=+) Minor attention, like no data fetched. 
-           | #90D58D  |   0  | ![#90D58D](https://via.placeholder.com/15/90D58D/000000?text=+) As `Foreground` color for insignificant things, like command completion.
-           | #C9C8CF  |   0  | ![#C9C8CF](https://via.placeholder.com/15/C9C8CF/000000?text=+) As `Foreground` color for insignificant things to grey them out.
+x          | #F2D463  | 150  | ![#F2D463](https://via.placeholder.com/15/F2D463/000000?text=+) Warning / attention required
+x          | #90D58D  | 100  | ![#90D58D](https://via.placeholder.com/15/90D58D/000000?text=+) Known good status
+x          | #C9C8CF  |  50  | ![#C9C8CF](https://via.placeholder.com/15/C9C8CF/000000?text=+) Minor attention, like no data fetched. 
+x          | #90D58D  |   0  | ![#90D58D](https://via.placeholder.com/15/90D58D/000000?text=+) As `Foreground` color for insignificant things, like command completion.
+x          | #C9C8CF  |   0  | ![#C9C8CF](https://via.placeholder.com/15/C9C8CF/000000?text=+) As `Foreground` color for insignificant things to grey them out.
 LightBlue  | #ADD8E6  |   0  | ![#ADD8E6](https://via.placeholder.com/15/ADD8E6/000000?text=+) A helper color to distinguish things, like owner, or to highlight a certain field, like SN for the user.
 Wheat      | #F5DEB3  |   0  | ![#F5DEB3](https://via.placeholder.com/15/F5DEB3/000000?text=+) A helper color to distinguish things, like owner, or to highlight a certain field, like SN for the user.
 
