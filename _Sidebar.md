@@ -1,5 +1,5 @@
-[![English](US-flag-icon-48.png)](Home) for english
+# English [![English](US-flag-icon-48.png)](Home)
 
-[![Русский](RU-flag-icon-48.png)](Home-ru) по-русски
+# Русский [![Русский](RU-flag-icon-48.png)](Home-ru)
 
 ## Main
