@@ -6,8 +6,9 @@
 * Загрузка логов
 * Навигация
 * Фильтр
+* Шаблоны
 
-## Template
+## Разработка шаблонов
 
 * Основы XML
 * Принципы
@@ -15,7 +16,7 @@
 * Правила
   * [Match](template-match-ru)
   * Detect
-  * Template
+  * [Template](template-template-ru)
   * File
   * Section
   * SplitAt

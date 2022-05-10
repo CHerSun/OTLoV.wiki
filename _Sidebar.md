@@ -6,8 +6,9 @@
 * Load logs
 * Navigation
 * Filtering
+* Templates
 
-## Template
+## Templates development
 
 * XML basics
 * Principles
@@ -15,7 +16,7 @@
 * Rules
   * [Match](template-match)
   * Detect
-  * Template
+  * [Template](template-template)
   * File
   * Section
   * SplitAt

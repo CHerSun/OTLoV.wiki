@@ -4,7 +4,7 @@ Normally Match rule is directly embedded into higher-level element using `Match`
 
 ## XML syntax
 
-Sample (`Highlight`)[template-highlight] element syntax with embedded Match rule:
+Sample [`Highlight`](template-highlight) element syntax with embedded Match rule:
 
 ``` xml
 <Highlight ... Match='' Exclude='' RO=''/>
