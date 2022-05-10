@@ -11,7 +11,7 @@
 
 * XML basics
 * Principles
-* Regex options
+* [RegEx options](Regex-options)
 * Rules
   * [Match](template-match)
   * Detect

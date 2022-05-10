@@ -11,7 +11,7 @@
 
 * Основы XML
 * Принципы
-* Опции RegEx
+* [Опции RegEx](Regex-options-ru)
 * Правила
   * [Match](template-match-ru)
   * Detect
