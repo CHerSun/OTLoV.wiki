@@ -22,7 +22,7 @@ For example, if you want case-sensitive pattern to match exactly `dOgS` you can 
 (?-i)dOgS
 ```
 
-See table with all option below for details.
+See table below with all options.
 
 ## RegEx options
 
