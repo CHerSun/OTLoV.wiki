@@ -26,7 +26,7 @@ See table with all option below for details.
 
 ## RegEx options
 
-Allows to set (RegEx parsing options)[https://docs.microsoft.com/en-us/dotnet/standard/base-types/regular-expression-options]. If you are using `RO` attribute - sum up individual values to get the final value.
+Allows to set [RegEx parsing options](https://docs.microsoft.com/en-us/dotnet/standard/base-types/regular-expression-options). If you are using `RO` attribute - sum up individual values to get the final value.
 
 Value | Name             | Inline | Meaning
 ------|------------------|--------|--------------------

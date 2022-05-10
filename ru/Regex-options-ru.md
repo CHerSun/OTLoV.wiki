@@ -26,9 +26,7 @@
 
 ## Опции RegEx
 
-Allows to set (RegEx parsing options)[https://docs.microsoft.com/en-us/dotnet/standard/base-types/regular-expression-options]. If you are using `RO` attribute - sum up individual values to get the final value.
-
-(Опции RegEx)[https://docs.microsoft.com/en-us/dotnet/standard/base-types/regular-expression-options] позволяют настроить поведение парсера RegEx. Если используется атрибут `RO` в шаблоне, то чтобы получить конечное значение нужно сложить значения индивидуальных опций.
+[Опции RegEx](https://docs.microsoft.com/en-us/dotnet/standard/base-types/regular-expression-options) позволяют настроить поведение парсера RegEx. Если используется атрибут `RO` в шаблоне, то чтобы получить конечное значение нужно сложить значения индивидуальных опций.
 
 Value | Name             | Inline | Meaning
 ------|------------------|--------|--------------------
