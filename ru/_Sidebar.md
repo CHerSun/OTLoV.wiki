@@ -15,7 +15,7 @@
 * [Опции RegEx](Regex-options-ru)
 * Правила
   * [Match](template-match-ru)
-  * Detect
+  * [Detect](template-detect-ru)
   * [Template](template-template-ru)
   * File
   * Section
