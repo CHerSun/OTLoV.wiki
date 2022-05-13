@@ -4,14 +4,14 @@ Recommended colors and priorities:
 
 Priority | Color, Hex, name                                                                     | Meaning
 ---------|--------------------------------------------------------------------------------------|----------------------------------------------
-200      | ![rect](https://www.colorbook.io/imagecreator.php?hex=F08080&width=16&height=16) `#F08080` LightCoral |  Critical status or fault
-150      | ![rect](https://www.colorbook.io/imagecreator.php?hex=F2D463&width=16&height=16) `#F2D463`            | Warning / attention required
-100      | ![rect](https://www.colorbook.io/imagecreator.php?hex=90D58D&width=16&height=16) `#90D58D`            | Known good status
-50       | ![rect](https://www.colorbook.io/imagecreator.php?hex=C9C8CF&width=16&height=16) `#C9C8CF`            | Minor attention, like no data fetched.
-0        | ![rect](https://www.colorbook.io/imagecreator.php?hex=90D58D&width=16&height=16) `#90D58D`            | As `Foreground` color for insignificant positive things, like command completion.
-0        | ![rect](https://www.colorbook.io/imagecreator.php?hex=C9C8CF&width=16&height=16) `#C9C8CF`            | As `Foreground` color for insignificant things to grey them out.
-0        | ![rect](https://www.colorbook.io/imagecreator.php?hex=ADD8E6&width=16&height=16) `#ADD8E6` LightBlue  | A helper color to distinguish things, like owner, or to highlight a certain field, like SN for the user.
-0        | ![rect](https://www.colorbook.io/imagecreator.php?hex=F5DEB3&width=16&height=16) `#F5DEB3` Wheat      | A helper color to distinguish things, like owner, or to highlight a certain field, like SN for the user.
+200      | ![bar](bar-color-16-F08080.png) `#F08080` LightCoral |  Critical status or fault
+150      | ![bar](bar-color-16-F2D463.png) `#F2D463`            | Warning / attention required
+100      | ![bar](bar-color-16-90D58D.png) `#90D58D`            | Known good status
+50       | ![bar](bar-color-16-C9C8CF.png) `#C9C8CF`            | Minor attention, like no data fetched.
+0        | ![bar](bar-color-16-90D58D.png) `#90D58D`            | As `Foreground` color for insignificant positive things, like command completion.
+0        | ![bar](bar-color-16-C9C8CF.png) `#C9C8CF`            | As `Foreground` color for insignificant things to grey them out.
+0        | ![bar](bar-color-16-ADD8E6.png) `#ADD8E6` LightBlue  | A helper color to distinguish things, like owner, or to highlight a certain field, like SN for the user.
+0        | ![bar](bar-color-16-F5DEB3.png) `#F5DEB3` Wheat      | A helper color to distinguish things, like owner, or to highlight a certain field, like SN for the user.
 
 ## XML syntax
 
