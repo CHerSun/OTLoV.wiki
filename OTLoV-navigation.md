@@ -22,7 +22,7 @@ Now, let's see what navigation tree has by expanding it. Let's say we are intere
 
 ![OTLoV enclosure FRUs selected in navigation tree screenshot](otlov-navigation-3-nav-item-enclosure-fru.png)
 
-If you are still on `Tree` tab - you can note that data tree became much smaller with only `enclosure-fru` elements. This is one of purposes of the navigation tree - to limit visibility. Feel free to check contents there, if you wish.
+If you are still on `Tree` tab - you can note that data tree became much smaller with only `enclosure-fru` elements. This is one of purposes of the navigation tree - to limit visibility.
 
 Now, let's keep the navigation tree selection at `enclosure-fru` and switch over to `Values` tab:
 
