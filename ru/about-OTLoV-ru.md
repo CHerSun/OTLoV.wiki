@@ -21,3 +21,7 @@
 Один из PHY некорректно себя вёл, что стало понятно только из логов и детального их анализа. Его счетчик скрыт глубоко в многомегабайтном логе среди сотен других счетчиков. OTLoV подсветит такое, чтобы это можно было быстро заметить.  | ![OTLoV counter highlight screenshot](about-otlov-highlights-1.png) | ![Small piece of source text](about-otlov-highlights-1-vs.png)
 Много разных статусов в 1 месте, легко пропустить негативный. OTLoV поможет заметить. | ![OTLoV keyword highlight screenshot](about-otlov-highlights-2.png) | ![Small piece of source text](about-otlov-highlights-2-vs.png)
 Мне нужно было проверить значения мощности сигнала TX/RX по портам. Фильтр OTLoV мгновенно даёт нужный мне результат. | ![OTLoV filtering screenshot](about-otlov-filtering-1.png) | ![Small piece of source text](about-otlov-filtering-1-vs.png)
+
+---
+
+См. далее: [Первый запуск](OTLoV-first-run-ru)

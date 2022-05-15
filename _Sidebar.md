@@ -2,10 +2,10 @@
 [![Русский](RU-flag-icon-48.png)](Home-ru)
 
 * [What is OTLoV](about-OTLoV)
-* First run
-* Load logs
-* Navigation
-* Filtering
+* [First run](OTLoV-first-run)
+* [Load logs](OTLoV-load-logs)
+* [Navigation](OTLoV-navigation)
+* [Filtering](OTLoV-filtering)
 * Templates
 
 ## Templates development

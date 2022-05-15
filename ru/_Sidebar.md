@@ -2,10 +2,10 @@
 [![Русский](RU-flag-icon-48.png)](Home-ru)
 
 * [Про OTLoV](about-OTLoV-ru)
-* Первый запуск
-* Загрузка логов
-* Навигация
-* Фильтр
+* [Первый запуск](OTLoV-first-run-ru)
+* [Загрузка логов](OTLoV-load-logs-ru)
+* [Навигация](OTLoV-navigation-ru)
+* [Фильтр](OTLoV-filtering-ru)
 * Шаблоны
 
 ## Разработка шаблонов
