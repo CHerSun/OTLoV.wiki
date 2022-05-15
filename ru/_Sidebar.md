@@ -6,7 +6,7 @@
 * [Загрузка логов](OTLoV-load-logs-ru)
 * [Навигация](OTLoV-navigation-ru)
 * [Фильтр](OTLoV-filtering-ru)
-* Шаблоны
+* [Шаблоны](OTLoV-templates-ru)
 
 ## Разработка шаблонов
 

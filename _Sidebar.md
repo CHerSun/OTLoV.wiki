@@ -6,7 +6,7 @@
 * [Load logs](OTLoV-load-logs)
 * [Navigation](OTLoV-navigation)
 * [Filtering](OTLoV-filtering)
-* Templates
+* [Templates](OTLoV-templates)
 
 ## Templates development
 

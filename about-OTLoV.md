@@ -11,6 +11,8 @@ That's where OTLoV could be helpful. It employs no magic. It does what ppl norma
 * build a navigational tree to easily access data,
 * extract values, group those into data tables.
 
+Unlike human being, a computer can process huge amount of text.
+
 Is it difficult not to miss an error counter deep in logs? Highlight it. Difficult to filter out noise events? Split into subsections and filter those. Need inventory data or configuration overview? Extract and build data tables for instant views.
 
 A few sample screenshots:
