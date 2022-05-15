@@ -1,7 +1,7 @@
 [![English](US-flag-icon-48.png)](Home)
 [![Русский](RU-flag-icon-48.png)](Home-ru)
 
-* Про OTLoV
+* [Про OTLoV](about-OTLoV-ru)
 * Первый запуск
 * Загрузка логов
 * Навигация
@@ -10,7 +10,7 @@
 
 ## Разработка шаблонов
 
-* Основы XML
+* [Основы XML](Template-XML-basics-ru)
 * Принципы
 * [Опции RegEx](Regex-options-ru)
 * Правила
