@@ -1,6 +1,8 @@
 [![English](US-flag-icon-48.png)](Home)
 [![Русский](RU-flag-icon-48.png)](Home-ru)
 
+## End-user
+
 * [What is OTLoV](about-OTLoV)
 * [First run](OTLoV-first-run)
 * [Load logs](OTLoV-load-logs)
@@ -14,11 +16,11 @@
 * Principles
 * [RegEx options](Regex-options)
 * Rules
-  * [Match](template-match)
-  * [Detect](template-detect)
   * [Template](template-template)
   * File
   * Section
+  * [Match](template-match)
+  * [Detect](template-detect)
   * SplitAt
   * Clean
   * ValueSeparator

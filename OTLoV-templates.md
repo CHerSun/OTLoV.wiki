@@ -21,8 +21,9 @@ Log                  | Level   | Vendor / equipment / software | Collected by
 Brocade supportsave  | ⭐     | Brocade FC SAN switches      | `supportsave`
 Cisco show tech      | ⭐⭐   | Cisco switches               | `show tech-support details`
 ddump                | ⭐⭐   | Seagate enclosures           | GEM CLI `ddump`
-EMC spcollect        | ⭐⭐   | EMC storages                 | `spcollect`
-Fortinet             | ⭐⭐   | Fortinet switches            | 
+EMC spcollect        | ⭐⭐   | EMC storages                 | `spcollect` - unpack `*_sus*` archives
+EMC Service data     | ⭐     | EMC storages                  | Multiple ways to collect. One of them - `svc_dc`. Unpack individual SP archives into separate folders.
+Fortinet             | ⭐⭐   | Fortinet switches            |
 HPE 3par eventlog    | ⭐     | HPE 3Par storage             | Insplore
 HPE ACU / ADU report | ⭐⭐⭐ | HPE SmartArrays / enclosures | `acureport` or `adureport`
 HPE EVA config       | ⭐⭐   | HPE EVA storage (legacy)     | get_config SSSU script
@@ -30,7 +31,7 @@ HPE GSP              | ⭐     | HPE legacy BCS servers with GSP | HPE GSP logs 
 HPE MP               | ⭐     | HPE BCS servers with MP       | HPE MP logs collection instructions. Logs in keyword mode.
 HPE Nickel           | ⭐⭐⭐⭐ | HPE servers running HP-UX OS | IBM nickel script or old HP nickel script
 HPE OA               | ⭐⭐⭐ | HPE blade servers            | Onboard Administrator show all script
-Lenovo DE            | ⭐⭐   | Lenovo DE storages           | 
+Lenovo DE            | ⭐⭐   | Lenovo DE storages           |
 Netapp FAS           | ⭐      | Netapp FAS storages          |
 Riverbed Sysdump     | ⭐⭐   | Riverbed appliances          | System dump
 Store.logs (TXT)     | ⭐⭐⭐ | Multiple vendors' storages (legacy) | standard logs collection
