@@ -8,6 +8,7 @@
 * [Load logs](OTLoV-load-logs)
 * [Navigation](OTLoV-navigation)
 * [Filtering](OTLoV-filtering)
+* [Regular Expressions RegEx](regex.md)
 * [Templates](OTLoV-templates)
 
 ## Templates development
