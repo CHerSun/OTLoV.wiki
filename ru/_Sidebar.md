@@ -8,7 +8,7 @@
 * [Загрузка логов](OTLoV-load-logs-ru)
 * [Навигация](OTLoV-navigation-ru)
 * [Фильтр](OTLoV-filtering-ru)
-* [Регулярные выражения RegEx](regex-ru.md)
+* [Регулярные выражения RegEx](regex-ru)
 * [Шаблоны](OTLoV-templates-ru)
 
 ## Разработка шаблонов
