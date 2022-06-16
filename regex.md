@@ -44,3 +44,12 @@ Pattern | Meaning
 `\b(OK|KO)\b` | `\b` - a word break (`\w` from one side). `(...)` - a group. `OK|KO` - OR pattern - either OK or KO. `\b(OK|KO)\b` will match standalone words `OK` or `KO`, but not characters inside a word (say, `OKKIE` won't be matched, as there's no word break after `OK`).
 `(?<!no )fail` | `(?<!...)` Negative lookbehind - there should be NO pattern denoted by `...` before. `fail` - match `fail` specifically. `(?<!no )fail` means - match `fail` if there's no `no ` before, i.e. `no fail` won't match, while `fail` will be matched.
 `\d*[1-9]\d*` | a number, which consists not only from zeroes.
+
+To use found values for replacements (`Replacement`):
+
+Pattern | Meaning
+-------|------------
+$0     | Full text matching RegEx pattern
+$1     | The first RegEx group matching text (groups are defined in brackets; order - from left to right; passive groups defined as `(?:...)` are ignored here)
+$2     | The second RegEx group value
+${name} | Value of the named group with name `name`, defined as `(?<name>...)`
