@@ -89,3 +89,17 @@ What if we don't need extra information and only need the book id? Then we could
 Here, a `<book` is still the start of the element, but the end is denoted with `/>` instead.
 
 Short element notation does NOT allow children elements. If you need children elements - you must use full notation.
+
+## XML & special characters
+
+XML standard reserves some characters for the XML formatting usage only. Also, XML doesn't support standard substitutions, like `\n` for new line, like `\t` for tab. Those characters must be substituted in special form. I've aggregated the most commonly used ones:
+
+Character        | In XML by name | In XML by dec code | In XML by hex code
+-----------------|----------------|--------------------|--------------------
+`<` less then    | `&lt;`         | `&#60;`            | `&#x3C;`
+`>` greater then | `&gt;`         | `&#62;`            | `&#x3E;`
+`&` ampersand    | `&amp;`        | `&#38;`            | `&#x26;`
+`"` double-quote | `&quot;`       | `&#34;`            | `&#x22;`
+`'` apostrophe   | `&apos;`       | `&#39;`            | `&#x27;`
+`\t` tab         |                | `&#9;`             | `&#x9;`
+`\n` new line    |                | `&#10;`            | `&#xA;`
