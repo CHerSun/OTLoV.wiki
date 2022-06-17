@@ -35,13 +35,13 @@ Pattern | Meaning
 `\n`    | matches new line character (OTLoV specially converts any line breaks into only `\n`).
 `$`     | anchor to match the end of the line. For multiline text behavior depends on [options](Regex-options).
 `\d{1,5}` | `\d` means Decimal (number), `{1,5}` - a quantifier, 1 to 5 characters. So `\d{1,5}` means - from 1 to 5 numbers.
-`ab|ba` | OR pattern - either `ab` or `ba`.
+`ab\|ba` | OR pattern - either `ab` or `ba`.
 
 More difficult examples:
 
 Pattern | Meaning
 --------|---------------
-`\b(OK|KO)\b` | `\b` - a word break (`\w` from one side). `(...)` - a group. `OK|KO` - OR pattern - either OK or KO. `\b(OK|KO)\b` will match standalone words `OK` or `KO`, but not characters inside a word (say, `OKKIE` won't be matched, as there's no word break after `OK`).
+`\b(OK\|KO)\b` | `\b` - a word break (`\w` from one side). `(...)` - a group. `OK\|KO` - OR pattern - either OK or KO. `\b(OK\|KO)\b` will match standalone words `OK` or `KO`, but not characters inside a word (say, `OKKIE` won't be matched, as there's no word break after `OK`).
 `(?<!no )fail` | `(?<!...)` Negative lookbehind - there should be NO pattern denoted by `...` before. `fail` - match `fail` specifically. `(?<!no )fail` means - match `fail` if there's no `no ` before, i.e. `no fail` won't match, while `fail` will be matched.
 `\d*[1-9]\d*` | a number, which consists not only from zeroes.
 
